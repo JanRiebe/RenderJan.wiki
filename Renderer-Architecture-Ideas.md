@@ -1,6 +1,6 @@
 Each pixel casts out a ray.
 * If this ray hits an object,
-    ** a ray to each light source is casted.
+** a ray to each light source is casted.
         *** If there is no geometry in the way to the light,
             **** a reference to the light and a factor for that light are stored for the camera pixel.
             **** The factor depends on the surface/shader of the object hit and the angle between the object normal and the ray to the light.
