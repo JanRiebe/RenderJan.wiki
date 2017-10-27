@@ -1,9 +1,9 @@
 Each pixel casts out a ray.
-*If this ray hits an object,
-    **a ray to each light source is casted.
-        ***If there is no geometry in the way to the light,
-            ****a reference to the light and a factor for that light are stored for the camera pixel.
-            ****The factor depends on the surface/shader of the object hit and the angle between the object normal and the ray to the light.
+* If this ray hits an object,
+    ** a ray to each light source is casted.
+        *** If there is no geometry in the way to the light,
+            **** a reference to the light and a factor for that light are stored for the camera pixel.
+            **** The factor depends on the surface/shader of the object hit and the angle between the object normal and the ray to the light.
             ****If a reference to this light has already been stored the factor is simply added to the preexisting one.
         ***If there is geometry in the way,
             ****The ray and hitpoint to that geometry are stored in a tree structure to be visited on the next recursion.
